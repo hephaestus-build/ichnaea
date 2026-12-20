@@ -10,7 +10,9 @@
   "timezone": "Europe/Berlin",
   "schedule": ["before 7am on monday"],
   "minimumReleaseAge": "7 days",
-  "dependencyDashboard": true,
+  "dependencyDashboard": {
+    "enabled": true
+  },
   "lockFileMaintenance": {
     "enabled": true,
     "schedule": ["before 7am on the first day of the month"]
