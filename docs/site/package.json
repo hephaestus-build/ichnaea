@@ -13,7 +13,7 @@
   "dependencies": {
     "@astrojs/starlight": "0.42.8",
     "@tumaet/ichnaea": "workspace:*",
-    "astro": "7.4.5",
+    "astro": "7.4.7",
     "es-module-lexer": "3.0.4",
     "hast-util-from-html": "2.1.0",
     "hast-util-select": "6.0.4",
