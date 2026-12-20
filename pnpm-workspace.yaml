@@ -24,4 +24,4 @@ ignoredOptionalDependencies:
 # 11.0.1). The tool only reads the build's own globs, and no release of it raises the pin yet.
 # Remove this override when an api-extractor release depends on a fixed minimatch.
 overrides:
-  "@microsoft/api-extractor>minimatch": 11.0.5
+  "@microsoft/api-extractor>minimatch": 11.0.8
